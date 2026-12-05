@@ -3,7 +3,7 @@ id: convert
 url: markdown/java/convert
 title: Convert files to various formats
 weight: 1
-description: "Artcles listed in this page explain the common usage scenarios when documents are stored in a local drive and you want to manage them using GroupDocs.Markdown API"
+description: "Articles listed in this page explain the common usage scenarios when documents are stored in a local drive and you want to manage them using GroupDocs.Markdown API"
 keywords: common usage
 productName: GroupDocs.Markdown for Java
 hideChildren: False
