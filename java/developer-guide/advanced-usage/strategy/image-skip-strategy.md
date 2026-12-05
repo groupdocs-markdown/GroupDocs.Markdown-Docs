@@ -3,7 +3,7 @@ id: image-skip-strategy
 url: markdown/java/image-skip-strategy
 title: Skip image
 weight: 3
-description: "The listed articles below explain how to skips saving images during document conversion."
+description: "The listed articles below explain how to skip saving images during document conversion."
 keywords:
 productName: GroupDocs.Markdown for Java
 hideChildren: False
