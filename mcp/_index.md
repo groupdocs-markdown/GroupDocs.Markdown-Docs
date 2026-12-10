@@ -103,5 +103,6 @@ Both can produce Markdown. [GroupDocs.Conversion](/conversion/mcp/) is the gener
 
 * [Quick start]({{< ref "markdown/mcp/getting-started/_index.md" >}}) · [Use cases]({{< ref "markdown/mcp/use-cases/_index.md" >}}) · [Troubleshooting & FAQ]({{< ref "markdown/mcp/troubleshooting-faq.md" >}})
 * GitHub: [server source](https://github.com/groupdocs-markdown/GroupDocs.Markdown.Mcp) · [installer](https://github.com/groupdocs/GroupDocs.Mcp.Installer) · [integration tests](https://github.com/groupdocs-markdown/GroupDocs.Markdown.Mcp.Tests)
-* [NuGet package](https://www.nuget.org/packages/GroupDocs.Markdown.Mcp) · [Docker image](https://github.com/orgs/groupdocs-markdown/packages/container/package/markdown-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-markdown/groupdocs-markdown-mcp)
+* [Product page](https://products.groupdocs.com/markdown/mcp/) · [NuGet package](https://www.nuget.org/packages/GroupDocs.Markdown.Mcp) · [Docker image](https://github.com/orgs/groupdocs-markdown/packages/container/package/markdown-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-markdown/groupdocs-markdown-mcp)
+* [Other GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/) — every server with its version, install command and links
 * Questions: [Markdown forum](https://forum.groupdocs.com/c/markdown/)

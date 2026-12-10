@@ -15,7 +15,7 @@ Everything needed to **install and run** the GroupDocs.Markdown MCP server on th
 
 | The .NET build at a glance | |
 |---|---|
-| Package | [`GroupDocs.Markdown.Mcp`](https://www.nuget.org/packages/GroupDocs.Markdown.Mcp) (current **26.9.0**) |
+| Package | [`GroupDocs.Markdown.Mcp`](https://www.nuget.org/packages/GroupDocs.Markdown.Mcp) (current **26.12.1**) |
 | One-command run | `dnx GroupDocs.Markdown.Mcp --yes` |
 | Container images | `ghcr.io/groupdocs-markdown/markdown-net-mcp` · `groupdocs/markdown-net-mcp` |
 | Prerequisites | [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) for the NuGet channel, or Docker |

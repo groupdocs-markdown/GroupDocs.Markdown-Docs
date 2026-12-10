@@ -7,7 +7,7 @@ description: "The convert_to_markdown MCP tool converts PDF, Word, Excel, EPUB a
 keywords: convert_to_markdown MCP tool, PDF to markdown AI agent, document to markdown RAG, EPUB to markdown MCP
 productName: GroupDocs.Markdown MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

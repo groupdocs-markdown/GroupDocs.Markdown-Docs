@@ -7,7 +7,7 @@ description: "The get_document_info MCP tool returns format, page count, title, 
 keywords: get_document_info MCP, page count before conversion, check document encrypted MCP, inspect document agent
 productName: GroupDocs.Markdown MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

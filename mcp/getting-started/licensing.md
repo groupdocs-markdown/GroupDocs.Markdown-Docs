@@ -116,7 +116,7 @@ Ask your agent *"what is the license status of the Markdown conversion server?"*
   "licensed": true,
   "source": "metered-keys",
   "consumption": { "quantity": 1234.5678, "credit": 9642.0 },
-  "server": { "name": "GroupDocs.Markdown.Mcp", "version": "26.9.0" },
+  "server": { "name": "GroupDocs.Markdown.Mcp", "version": "26.12.1" },
   "engine": { "name": "GroupDocs.Markdown", "version": "26.3" }
 }
 ```
