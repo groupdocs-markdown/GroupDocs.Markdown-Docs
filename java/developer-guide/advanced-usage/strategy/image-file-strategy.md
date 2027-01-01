@@ -3,7 +3,7 @@ id: image-file-strategy
 url: markdown/java/image-file-strategy
 title: Save image as file
 weight: 2
-description: "The listed articles below explain how to saves images to the file system during document conversion."
+description: "The listed articles below explain how to save images to the file system during document conversion."
 keywords:
 productName: GroupDocs.Markdown for Java
 hideChildren: False
